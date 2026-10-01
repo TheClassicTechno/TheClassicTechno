@@ -14,5 +14,8 @@ Hi! My name is Juli and I'm a Stanford CS Major (AI Track) + Music minor junior 
 compression-dictionary-transport-threejs-demo, WebKit (Apple), interactive-decision-support-system, and LangChain.
 I also like to make articles on AI subjects: https://medium.com/@technojules
 
+## my new fav ml research area: 
+ever since taking cs224n at stanford, ive fallen in love experimenting with and learning about LLMs research in general, especially related to truthfulness, sycophancy, alignment, and mechanistic interpretability, and i find it fascinating to break apart llms to see what we can do to change and improve its performance. over the past year, ive done research projects such as how to reduce sycophancy with GRPO on medical QA datasets, ablating attention heads on GPT 2, and linear probing to check deception in LLM layer.
+
 ## Personal Links
 - [LinkedIn](https://www.linkedin.com/in/juliahuang-/) - [Website](https://juliahuang-techno-jules.replit.app/) - [Devpost](https://devpost.com/technojules) - [Google Scholar](https://scholar.google.com/citations?user=RNblwp0AAAAJ&hl=en) - [Medium](https://medium.com/@technojules) - [X/Twitter] (https://x.com/juleshuang7) -  [HuggingFace] ([https://huggingface.co/technojules](https://huggingface.co/technojules)) 
