@@ -19,3 +19,26 @@ ever since taking cs224n at stanford, ive fallen in love experimenting with and 
 
 ## Personal Links
 - [LinkedIn](https://www.linkedin.com/in/juliahuang-/) - [Website](https://juliahuang-techno-jules.replit.app/) - [Devpost](https://devpost.com/technojules) - [Google Scholar](https://scholar.google.com/citations?user=RNblwp0AAAAJ&hl=en) - [Medium](https://medium.com/@technojules) - [X/Twitter] (https://x.com/juleshuang7) -  [HuggingFace] ([https://huggingface.co/technojules](https://huggingface.co/technojules)) 
+
+another bio
+Hi! My name is Juli and I'm a Stanford CS Major (AI Track) + Music minor senior + incoming Masters with both experiences and interests in research in: healthcare/computer vision, NLP/safety/alignment, agents, and robotics.
+
+- Research: previously worked on LLM evaluation & benchmarking, multi-agent debate, post-training RL, interpretability, quantitative ML, and medical computer vision with 8 published papers at PMLR, LNCS, NeurIPS, and more. 
+
+- Industry experience across Apple (C++ systems + health ML), Google and Waymo (ML features and agents), and Uber (databases + distributed systems)
+
+- Hobbies:  hackathons, piano covers and composing, EDM music production, concerts, poker, chess, hiking:
+
+Former competitive classical pianist:)
+
+
+
+Open to ML research / engineer roles starting june 2027 or june 2028! 
+
+
+
+Contact: julih (stanford email) Website: https://juliahuang--techno-jules.replit.app/
+
+
+
+212 | "千里之行，始于足下." -lao tzu
