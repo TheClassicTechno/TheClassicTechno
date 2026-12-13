@@ -18,7 +18,7 @@ I also like to make articles on AI subjects: https://medium.com/@technojules
 ever since taking cs224n at stanford, ive fallen in love experimenting with and learning about LLMs research in general, especially related to truthfulness, sycophancy, alignment, and mechanistic interpretability, and i find it fascinating to break apart llms to see what we can do to change and improve its performance. over the past year, ive done research projects such as how to reduce sycophancy with GRPO on medical QA datasets, ablating attention heads on GPT 2, and linear probing to check deception in LLM layer.
 
 ## Personal Links
-- [LinkedIn](https://www.linkedin.com/in/juliahuang-/) - [OpenReview research]([https://juliahuang-techno-jules.replit.app](https://openreview.net/profile?id=~Juli_Huang1)/) - [Devpost](https://devpost.com/technojules) - [Google Scholar](https://scholar.google.com/citations?user=RNblwp0AAAAJ&hl=en) - [Medium](https://medium.com/@technojules) - [X/Twitter] (https://x.com/juleshuang7) -  [HuggingFace] ([https://huggingface.co/technojules](https://huggingface.co/technojules)) 
+- [LinkedIn](https://www.linkedin.com/in/juliahuang-/) - [OpenReview research](https://openreview.net/profile?id=~Juli_Huang1)/) - [Devpost](https://devpost.com/technojules) - [Google Scholar](https://scholar.google.com/citations?user=RNblwp0AAAAJ&hl=en) - [Medium](https://medium.com/@technojules) - [X/Twitter] (https://x.com/juleshuang7) -  [HuggingFace] ([https://huggingface.co/technojules](https://huggingface.co/technojules)) 
 
 another bio
 Hi! My name is Juli and I'm a Stanford CS Major (AI Track) + Music minor senior + incoming Masters with both experiences and interests in research in: healthcare/computer vision, NLP/safety/alignment, agents, and robotics.
