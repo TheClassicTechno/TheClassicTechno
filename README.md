@@ -1,44 +1,41 @@
-- 👋 Hi! I'm Julia (Juli)! Contact: julih (stanford email)
-- @techno-jules is my second account for other projects :) 
-- 👀 I'm passionate about creating software, finance, and ai projects especially for hackathons, industry, and research :)
-- 🌱 I love building up skills, whether it's in coding, math, chess, poker, writing, or music.
-- 💞️ Currently exploring and learning: AI agents and interpretability :))
-- 🌟 Fun fact: I have a passion for fruits (not related to Passionfruit by Drake)
-## Biography
-Hi! My name is Juli and I'm a Stanford CS Major (AI Track) + Music minor junior with both experiences and interests in ML research, quant trading, and software. 
-- Currently: doing ML research on diffusion, agents at stanford AI labs
-- Research: previously worked on LLM evaluation & benchmarking, post-training RL, quantitative ML, and medical computer vision
-- Industry experience across Apple (C++ systems), Google (ML features), and Uber (databases + distributed systems)
-- Hobbies: hackathons, piano covers and composing, EDM music production, poker, chess, hiking:) 
-## Open Source Contributions
-compression-dictionary-transport-threejs-demo, WebKit (Apple), interactive-decision-support-system, and LangChain.
-I also like to make articles on AI subjects: https://medium.com/@technojules
+## Hi, I'm Juli Huang 👋
 
-## my new fav ml research area: 
-ever since taking cs224n at stanford, ive fallen in love experimenting with and learning about LLMs research in general, especially related to truthfulness, sycophancy, alignment, and mechanistic interpretability, and i find it fascinating to break apart llms to see what we can do to change and improve its performance. over the past year, ive done research projects such as how to reduce sycophancy with GRPO on medical QA datasets, ablating attention heads on GPT 2, and linear probing to check deception in LLM layer.
+I'm a Stanford Computer Science student (AI track, undergraduate + coterminal master's) with a minor in Music.
 
-## Personal Links
-- [LinkedIn](https://www.linkedin.com/in/juliahuang-/) - [OpenReview research](https://openreview.net/profile?id=~Juli_Huang1)/) - [Devpost](https://devpost.com/technojules) - [Google Scholar](https://scholar.google.com/citations?user=RNblwp0AAAAJ&hl=en) - [Medium](https://medium.com/@technojules) - [X/Twitter] (https://x.com/juleshuang7) -  [HuggingFace] ([https://huggingface.co/technojules](https://huggingface.co/technojules)) 
+My research is on **AI reliability and evaluation**: interpretability, agent memory and reasoning, and medical AI. I'm most interested in why a model or method can look good on a benchmark and still fail once people rely on its outputs, and in designing experiments and controls that tell those two cases apart.
 
-another bio
-Hi! My name is Juli and I'm a Stanford CS Major (AI Track) + Music minor senior + incoming Masters with both experiences and interests in research in: healthcare/computer vision, NLP/safety/alignment, agents, and robotics.
+## Selected research
 
-- Research: previously worked on LLM evaluation & benchmarking, multi-agent debate, post-training RL, interpretability, quantitative ML, and medical computer vision with 8 published papers at PMLR, LNCS, NeurIPS, and more. 
+**What Should an Agent Remember? Disentangling Retention from Retrieval in Bounded-Memory Evaluation**
+Sole author · 2026 · [paper (arXiv:2610.00366)](https://arxiv.org/abs/2610.00366) · [code](https://github.com/TheClassicTechno/MemoryLLMAgentProject)
+Memory benchmarks for LLM agents often compare methods that differ in both what they keep and what they retrieve. Holding access fixed, query-aware selection improves recall by 15.5 points; a mixed comparison reports 68.7 points, of which 53.2 come from access alone.
 
-- Industry experience across Apple (C++ systems + health ML), Google and Waymo (ML features and agents), and Uber (databases + distributed systems)
+**When Do Attention-Head Ablations Support Causal Claims? Projection-Level Confounds, Floor Effects, and Matched Controls**
+Sole author · 2026 · [paper (arXiv:2610.00373)](https://arxiv.org/abs/2610.00373) · [code](https://github.com/TheClassicTechno/InterpretabilityNLPProject)
+A common way of "zeroing a head" in GPT-2 is nearly uncorrelated with a correct pre-projection ablation (r = 0.057) and picks a completely different set of important heads. Defensible claims need correct intervention placement, a non-saturated metric, and matched held-out controls.
 
-- Hobbies:  hackathons, piano covers and composing, EDM music production, concerts, poker, chess, hiking:
+**Synthesizing Post-Acetazolamide Cerebral Blood Flow Maps from Baseline MRI in Moyamoya Using 3D Generative AI**
+First author · MLHC 2026, PMLR 340 · [paper](https://proceedings.mlr.press/v340/huang26b.html) · [code](https://github.com/TheClassicTechno/cae3d-moyamoya-cbf-synthesis)
+A 3D conditional autoencoder predicts post-challenge cerebral blood flow from baseline MRI, compared against diffusion, neural-operator and foundation-model baselines, with attention to regional failures that whole-brain metrics hide.
 
-Former competitive classical pianist:)
+**Do Reasoning-Quality Metrics Predict Better Decisions? Verifying Multi-Agent Debate Against External Market Outcomes**
+First author · NeurIPS 2026 Verify-Agents workshop · [code](https://github.com/TheClassicTechno/cs372research)
+Across 210 multi-agent debate runs on 35 simulated portfolio scenarios, rubric reasoning scores showed no detectable association with risk-adjusted outcomes (Sharpe r = +0.07).
 
+**Also:** reducing sycophancy in medical LLMs with SFT vs. GRPO ([code](https://github.com/TheClassicTechno/cs224nresearch)) · [VisionGuard](https://github.com/TheClassicTechno/VisionGuard-AI-for-Safer-Driving), a driving-safety assistant (TreeHacks Tesla Autonomy Grand Prize)
 
+## Research interests
 
-Open to ML research / engineer roles starting june 2027 or june 2028! 
+AI reliability and evaluation · mechanistic interpretability · agent memory and reasoning · medical AI safety · reinforcement learning
 
+## Beyond research
 
+I enjoy teaching CS and mentoring younger students, building accessibility tools, and working where music meets computing. I'm a former competitive classical pianist and also like hackathons, composing, chess and hiking.
 
-Contact: julih (stanford email) Website: https://juliahuang--techno-jules.replit.app/
+## Links
 
+[Google Scholar](https://scholar.google.com/citations?user=RNblwp0AAAAJ) · [OpenReview](https://openreview.net/profile?id=~Juli_Huang1) · [LinkedIn](https://www.linkedin.com/in/juliahuang-/) · [Website](https://juliahuang--techno-jules.replit.app/) · [Hugging Face](https://huggingface.co/technojules) · [Medium](https://medium.com/@technojules)
 
+Contact: julih (Stanford email) · [@techno-jules](https://github.com/techno-jules) is my second GitHub account.
 
-212 | "千里之行，始于足下." -lao tzu
+*"千里之行，始于足下."* (A journey of a thousand miles begins with a single step.) — Lao Tzu
