@@ -34,7 +34,7 @@ I enjoy teaching CS and mentoring younger students, building accessibility tools
 
 ## Links
 
-[Google Scholar](https://scholar.google.com/citations?user=RNblwp0AAAAJ) · [OpenReview](https://openreview.net/profile?id=~Juli_Huang1) · [LinkedIn](https://www.linkedin.com/in/juliahuang-/) · [Website](https://juliahuang--techno-jules.replit.app/) · [Hugging Face](https://huggingface.co/technojules) · [Medium](https://medium.com/@technojules) [X] (https://x.com/juli_huang7)
+[Google Scholar](https://scholar.google.com/citations?user=RNblwp0AAAAJ) · [OpenReview](https://openreview.net/profile?id=~Juli_Huang1) · [LinkedIn](https://www.linkedin.com/in/juliahuang-/) · [Website](https://juliahuang--techno-jules.replit.app/) · [Hugging Face](https://huggingface.co/technojules) · [Medium](https://medium.com/@technojules) [X](https://x.com/juli_huang7)
 
 Contact: julih (Stanford email) · [@techno-jules](https://github.com/techno-jules) is my second GitHub account.
 
