@@ -4,6 +4,8 @@ Stanford Computer Science (AI) · Undergraduate and coterminal master’s studen
 
 I study **AI reliability**. I design experiments to find out when a model’s apparent success depends on how we test it, from the information an agent can access to the way we intervene on a transformer.
 
+[Personal Website](https://juli-huang.github.io/)
+
 [Google Scholar](https://scholar.google.com/citations?user=RNblwp0AAAAJ) · [OpenReview](https://openreview.net/profile?id=~Juli_Huang1) · [LinkedIn](https://www.linkedin.com/in/juliahuang-/) · [Medium](https://medium.com/@technojules)
 
 ## Selected research
