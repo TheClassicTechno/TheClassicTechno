@@ -1,41 +1,47 @@
-## Hi, I'm Juli Huang 👋
+# Hi, I'm Juli Huang 👋
 
-I'm a Stanford Computer Science student (AI track, undergraduate + coterminal master's) with a minor in Music.
+Stanford Computer Science (AI) · Undergraduate and coterminal master’s student · Music minor
 
-My research is on **AI reliability and evaluation**: interpretability, agent memory and reasoning, and medical AI. I'm most interested in why a model or method can look good on a benchmark and still fail once people rely on its outputs, and in designing experiments and controls that tell those two cases apart.
+I study **AI reliability**. I design experiments to find out when a model’s apparent success depends on how we test it, from the information an agent can access to the way we intervene on a transformer.
+
+[Google Scholar](https://scholar.google.com/citations?user=RNblwp0AAAAJ) · [OpenReview](https://openreview.net/profile?id=~Juli_Huang1) · [LinkedIn](https://www.linkedin.com/in/juliahuang-/) · [Medium](https://medium.com/@technojules)
 
 ## Selected research
 
-**What Should an Agent Remember? Disentangling Retention from Retrieval in Bounded-Memory Evaluation**
-Sole author · 2026 · [paper (arXiv:2610.00366)](https://arxiv.org/abs/2610.00366) · [code](https://github.com/TheClassicTechno/MemoryLLMAgentProject)
-Memory benchmarks for LLM agents often compare methods that differ in both what they keep and what they retrieve. Holding access fixed, query-aware selection improves recall by 15.5 points; a mixed comparison reports 68.7 points, of which 53.2 come from access alone.
+### When Do Attention-Head Ablations Support Causal Claims?
 
-**When Do Attention-Head Ablations Support Causal Claims? Projection-Level Confounds, Floor Effects, and Matched Controls**
-Sole author · 2026 · [paper (arXiv:2610.00373)](https://arxiv.org/abs/2610.00373) · [code](https://github.com/TheClassicTechno/InterpretabilityNLPProject)
-A common way of "zeroing a head" in GPT-2 is nearly uncorrelated with a correct pre-projection ablation (r = 0.057) and picks a completely different set of important heads. Defensible claims need correct intervention placement, a non-saturated metric, and matched held-out controls.
+Sole author · NeurIPS 2026 Interpretability as a Science Workshop · [Paper](https://arxiv.org/abs/2610.00373) · [Poster](https://github.com/TheClassicTechno/InterpretabilityNLPProject/blob/main/neurips/poster/poster.pdf) · [Code](https://github.com/TheClassicTechno/InterpretabilityNLPProject)
 
-**Synthesizing Post-Acetazolamide Cerebral Blood Flow Maps from Baseline MRI in Moyamoya Using 3D Generative AI**
-First author · MLHC 2026, PMLR 340 · [paper](https://proceedings.mlr.press/v340/huang26b.html) · [code](https://github.com/TheClassicTechno/cae3d-moyamoya-cbf-synthesis)
-A 3D conditional autoencoder predicts post-challenge cerebral blood flow from baseline MRI, compared against diffusion, neural-operator and foundation-model baselines, with attention to regional failures that whole-brain metrics hide.
+In my [December 2026 experiments](https://github.com/TheClassicTechno/InterpretabilityNLPProject#revision-experiments-dec-2026), the target head’s median share of the contribution removed by naive post-projection ablation was just **5–6%** across GPT-2, DistilGPT2 and Qwen2.5. On GPT-2, replacing heads with position-specific means selected the same five heads as resampling. Zero ablation selected a different set.
 
-**Do Reasoning-Quality Metrics Predict Better Decisions? Verifying Multi-Agent Debate Against External Market Outcomes**
-First author · NeurIPS 2026 Verify-Agents workshop · [code](https://github.com/TheClassicTechno/cs372research)
-Across 210 multi-agent debate runs on 35 simulated portfolio scenarios, rubric reasoning scores showed no detectable association with risk-adjusted outcomes (Sharpe r = +0.07).
+### What Should an Agent Remember?
 
-**Also:** reducing sycophancy in medical LLMs with SFT vs. GRPO ([code](https://github.com/TheClassicTechno/cs224nresearch)) · [VisionGuard](https://github.com/TheClassicTechno/VisionGuard-AI-for-Safer-Driving), a driving-safety assistant (TreeHacks Tesla Autonomy Grand Prize)
+Sole author · 2026 preprint · [Paper](https://arxiv.org/abs/2610.00366) · [Code](https://github.com/TheClassicTechno/MemoryLLMAgentProject)
 
-## Research interests
+Does a memory system retrieve evidence better, or does it keep more history? On 470 LongMemEval-S questions, the advantage over recency fell from **33.2 to 4.0 percentage points** in evidence recall when both methods read the same 50 most recent turns. [December 2026 results](https://github.com/TheClassicTechno/MemoryLLMAgentProject#headline-results)
 
-AI reliability and evaluation · mechanistic interpretability · agent memory and reasoning · medical AI safety · reinforcement learning
+### Predicting cerebral blood flow in Moyamoya disease
 
-## Beyond research
+First author · MLHC 2026, PMLR 340 · [Paper](https://proceedings.mlr.press/v340/huang26b.html) · [Code and results](https://github.com/TheClassicTechno/cae3d-moyamoya-cbf-synthesis)
 
-I enjoy teaching CS and mentoring younger students, building accessibility tools, and working where music meets computing. I'm a former competitive classical pianist and also like hackathons, composing, chess and hiking.
+Our 3D conditional autoencoder predicted post-acetazolamide blood flow from baseline MRI. It had the lowest whole-brain mean absolute error in our comparison, yet underestimated the average regional increase in blood flow.
 
-## Links
+### Do Reasoning-Quality Metrics Predict Better Decisions?
 
-[Google Scholar](https://scholar.google.com/citations?user=RNblwp0AAAAJ) · [OpenReview](https://openreview.net/profile?id=~Juli_Huang1) · [LinkedIn](https://www.linkedin.com/in/juliahuang-/) · [Website](https://juliahuang--techno-jules.replit.app/) · [Hugging Face](https://huggingface.co/technojules) · [Medium](https://medium.com/@technojules)  · [X](https://x.com/juli_huang7) ·[Substack](https://substack.com/@julihuang)
+First author · NeurIPS 2026 Verify-Agents Workshop · [Paper](https://github.com/TheClassicTechno/cs372research/blob/main/neuripsworkshoppaper.pdf) · [Poster](https://github.com/TheClassicTechno/cs372research/blob/main/neurips_poster_template_for_agentic_financial_one/poster.pdf) · [Code and data](https://github.com/TheClassicTechno/cs372research)
 
-Contact: julih (Stanford email) · [@techno-jules](https://github.com/techno-jules) is my second GitHub account.
+Across 210 runs on 35 simulated portfolio scenarios, we found no detectable association between reasoning scores and Sharpe ratios (pooled *r* = 0.07, scenario-clustered 95% CI −0.13 to 0.25).
 
-*"千里之行，始于足下."* (A journey of a thousand miles begins with a single step.) — Lao Tzu
+### Verifying Persistent Constraint Compliance in Multi-Turn LLM Agents
+
+First author · NeurIPS 2026 Verify-Agents Workshop · [MACS](https://github.com/interactive-decision-support-system/idss-backend) · [Audit code and stored outputs](https://github.com/interactive-decision-support-system/idss-backend/tree/main/neurips/release/macs_verifier_audit)
+
+We tested whether shopping agents respected constraints across turns. The final-turn checker gave its maximum score on 149 of 150 runs, leaving the LLM judge to drive most of the variation in scores.
+
+## Additional research and engineering
+
+- [Medical LLM sycophancy](https://github.com/TheClassicTechno/cs224nresearch) — We evaluated SFT, DPO and GRPO. With a consistent judge and a larger generation budget, most of the SFT accuracy gain disappeared and the GRPO effect was unreliable.
+- [VisionGuard](https://github.com/TheClassicTechno/VisionGuard-AI-for-Safer-Driving) — A driving-video question answering prototype that won a Tesla Grand Prize at TreeHacks.
+- [Search-based planning](https://github.com/TheClassicTechno/SearchBasedAutonomousAgent) — Comparing A*, BFS and MCTS under compute limits.
+
+Outside research, I enjoy classical piano, composing, mentoring, chess and hiking.
