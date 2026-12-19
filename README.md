@@ -2,7 +2,7 @@
 
 Stanford Computer Science (AI) · Undergraduate and coterminal master’s student · Music minor
 
-I study **AI reliability**. I design experiments to find out when a model’s apparent success depends on how we test it, from the information an agent can access to the way we intervene on a transformer.
+I study **AI reliability, safety, and trustworthiness**. I design experiments to find out when a model’s apparent success depends on how we test it, from the information an agent can access to the way we intervene on a transformer.
 
 [Personal Website](https://juli-huang.github.io/)
 
