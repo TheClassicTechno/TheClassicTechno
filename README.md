@@ -6,7 +6,8 @@ I study **AI reliability, safety, and trustworthiness**. I design experiments to
 
 [Personal Website](https://juli-huang.github.io/)
 
-[Google Scholar](https://scholar.google.com/citations?user=RNblwp0AAAAJ) · [OpenReview](https://openreview.net/profile?id=~Juli_Huang1) · [LinkedIn](https://www.linkedin.com/in/juliahuang-/) · [Medium](https://medium.com/@technojules)
+[Google Scholar](https://scholar.google.com/citations?user=RNblwp0AAAAJ) · [OpenReview](https://openreview.net/profile?id=~Juli_Huang1) · [LinkedIn](https://www.linkedin.com/in/juliahuang-/) · [Substack] (https://julihuang.substack.com/) ·
+[Medium](https://medium.com/@technojules)
 
 ## Selected research
 
