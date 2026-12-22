@@ -4,6 +4,11 @@ Stanford Computer Science (AI) · Undergraduate and coterminal master’s studen
 
 I study **AI reliability, safety, and trustworthiness**. I design experiments to find out when a model’s apparent success depends on how we test it, from the information an agent can access to the way we intervene on a transformer.
 
+Examples of my AI safety works:
+- MACS: Can we **trust** the methods we use to evaluate AI agents?
+- Moyamoya: Can we **trust** image reconstruction metrics to reflect medically meaningful accuracy?
+- Mechanistic interpretability: Can we **trust** the experiments we use to explain what's happening inside an LLM?
+
 [Personal Website](https://juli-huang.github.io/)
 
 [Google Scholar](https://scholar.google.com/citations?user=RNblwp0AAAAJ) · [OpenReview](https://openreview.net/profile?id=~Juli_Huang1) · [LinkedIn](https://www.linkedin.com/in/juliahuang-/) · [Substack](https://julihuang.substack.com/) ·
